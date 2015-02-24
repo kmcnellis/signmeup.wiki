@@ -1,6 +1,6 @@
 Steps:
 * Download the repo
-* On linux, run `sudo apt-get install nodejs-legacy mongo`
+* On linux, run `sudo apt-get install nodejs-legacy mongo npm`
 * On mac:
 * * run `brew install mongo grunt grunt-cli bower`
 * * Also, download and install nodejs
